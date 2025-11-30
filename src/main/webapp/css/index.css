@@ -1,0 +1,254 @@
+/*
+	Ciao, questo è un file CSS (o Cascading Style Sheets)
+	
+	Qui dentro possiamo riprendere gli ID o le classi di un elemento HTML che
+	hai definito in un file JSP o HTML e dargli uno stile che preferisci.
+	
+	Per partire, trovi una configurazione di base di stili CSS che ho realizzato
+	per dare uno stile di partenza alla pagina index.jsp.
+	
+	NOTA: QUESTO è UN FILE CSS ESTERNO. QUESTO SIGNIFICA CHE DEVI RICHIAMARE QUESTO FILE NEL
+	TUO TEMPLATE O FILE JSP CON L'ELEMENTO HTML <link>
+	
+	
+	Questa prima dichiarazione CSS con l'asterisco, indica che tutti gli elementi HTML 
+	(*, asterisco, significa TUTTI) devono seguire le direttive indicate tra parentesi graffe.
+	
+	Quella che vedi qui sotto è una formattazione base in CSS (o reset CSS)
+*/
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* Stile per il "body" della pagina HTML */
+body {
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+  
+/* stili per contenitori e widget */      
+.container {
+	max-width: 900px;
+    margin: 0 auto;
+}
+
+.card {
+	background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    margin-bottom: 30px;
+}
+
+/* aggiungi margini per i paragrafi */
+p {
+	margin-bottom: 10px;
+}
+
+/* stili per titoli e intestazioni */
+h1 {
+	color: #2c3e50;
+	margin-bottom: 10px;
+	font-size: 2.5em;
+}
+
+.subtitle {
+	color: #7f8c8d;
+	font-size: 1.1em;
+	margin-bottom: 30px;
+}
+
+/* stile per i paragrafi */
+.align-center {
+	text-align: center;
+}
+
+/* classi per widget html generici */
+.info-box {
+	background: #f8f9fa;
+	border-left: 4px solid #667eea;
+	padding: 20px;
+	border-radius: 0 10px 10px 0;
+	margin: 20px 0;
+}
+
+.info-box h3 {
+	color: #667eea;
+	margin-bottom: 10px;
+}
+
+.links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.link-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.link-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+}
+
+.link-card h4 {
+    font-size: 1.2em;
+    margin-bottom: 8px;
+}
+
+.link-card p {
+    opacity: 0.9;
+    font-size: 0.9em;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.tech-badge {
+    background: #e8f4f8;
+    color: #2c3e50;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.server-info {
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 20px;
+    border-radius: 10px;
+    font-family: 'Courier New', monospace;
+    margin-top: 20px;
+}
+
+.server-info code {
+    color: #1abc9c;
+}
+
+/* Stili per form e input */
+form {
+    margin-top: 20px;
+    width: 100%;
+}
+
+.form-constrained {
+	width: 450px;
+	margin: 0 auto;
+}
+
+.form-constrained > form *:not(label) {
+	min-width: 100% !important;
+	width: 100% !important;
+}
+
+input[type="text"] {
+    padding: 12px 20px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    width: 250px;
+    transition: border-color 0.3s
+}
+
+input[type="text"]:focus {
+	outline: none;
+    border-color: #667eea;
+}
+
+.form-row {
+	margin-bottom: 22px;
+}
+
+label {
+	display: block;
+	width: 100%;
+	margin-bottom: 8px;
+}
+
+.success {
+	background: green;
+	color: #fff;
+	border-radius: 12px;
+	padding: 15px;
+}
+
+.error {
+	background: #ff0000;
+	padding: 15px;
+	border-radius: 12px;
+	color: #fff;
+}
+
+/* Questi sono gli stili per i pulsanti HTML */
+button, .primary-btn {
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	color: white;
+	border: none;
+	padding: 12px 30px;
+	border-radius: 8px;
+	font-size: 1em;
+	cursor: pointer;
+	transition: transform 0.2s;
+}
+
+button:hover {
+	transform: scale(1.05);
+}
+
+/* Classi utility */
+.mb-5 {
+	margin-bottom: 5px;	
+}
+
+.mb-10 {
+	margin-bottom: 10px;	
+}
+
+.mb-20 {
+	margin-bottom: 20px;
+}
+
+.mt-20 {
+	margin-top: 20px;
+}
+
+/* liste */
+ul li {
+	margin-left: 20px;
+}
+
+.user-listing {
+	margin: 40px auto 0px auto;
+}
+
+.user-listing th, .user-listing td {
+	width: 120px;
+	text-align: left;
+	border: 1px solid #0c0c0c;
+	padding: 10px;
+}
+
+.user-listing th *, .user-listing td * {
+	align-items: center;
+	items: center;
+}
+
+.user-listing td form {
+	margin: 0;
+}
